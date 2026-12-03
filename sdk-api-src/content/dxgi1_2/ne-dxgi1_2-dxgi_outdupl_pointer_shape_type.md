@@ -60,7 +60,7 @@ The pointer type is a monochrome mouse pointer, which is  a monochrome bitmap. T
 
 ### -field DXGI_OUTDUPL_POINTER_SHAPE_TYPE_COLOR:0x2
 
-The pointer type is a color mouse pointer, which is  a color bitmap. The bitmap's size is specified by width and height in a 32 bpp ARGB DIB format.
+The pointer type is a color mouse pointer, which is  a color bitmap. The bitmap's size is specified by width and height in a 32 bpp ARGB DIB format with premultiplied alpha.
 
 ### -field DXGI_OUTDUPL_POINTER_SHAPE_TYPE_MASKED_COLOR:0x4
 
